@@ -66,7 +66,7 @@ npm run import -- remove 1      # delete a source and its imported events
 | Frontend | React 19, React Router, Vite, hand-written responsive CSS |
 | Backend | Node.js, Express 5, Zod, bcryptjs, jsonwebtoken |
 | Database | PostgreSQL 16 (`pg`, raw SQL, transactions, GIN index on tags) |
-| Testing | Node's built-in test runner + Supertest against a real Postgres (86 tests) |
+| Testing | Node's built-in test runner + Supertest against a real Postgres (90 tests) |
 | DevOps | Docker Compose (db + api + nginx-served SPA), GitHub Actions CI |
 
 ## Run it
