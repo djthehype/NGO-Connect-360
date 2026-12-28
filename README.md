@@ -149,4 +149,4 @@ React SPA ──/api──▶ nginx ──▶ Express API ──▶ PostgreSQL
 
 ## Legacy prototype
 
-The original PHP/MySQL prototype (static pages plus basic login/signup) is kept at the repo root and in `NGOConnect/` for history. It stored plain-text passwords and built SQL by string concatenation, which is what motivated this rewrite. It is superseded by `app/`.
+The original PHP/MySQL prototype is kept in [`legacy/php-prototype/`](legacy/php-prototype/) for history only. It stored plain-text passwords and built SQL by string concatenation, which is what motivated this rewrite, and it is clearly marked as insecure and not for use. It is superseded by `app/`.
